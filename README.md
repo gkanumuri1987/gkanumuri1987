@@ -18,6 +18,8 @@ A volunteer coordination pilot. Members can RSVP, complete assigned work, and su
 
 [View source and try the demo](https://github.com/gkanumuri1987/cadrenleader#readme)
 
+[![Latest public commit](https://img.shields.io/github/last-commit/gkanumuri1987/cadrenleader?style=flat-square&color=21483f)](https://github.com/gkanumuri1987/cadrenleader/commits)
+
 ### ![FashionAtDoor — Jyotish AI](assets/products/fashion.png)
 
 A Vedic astrology app that uses a Python engine to compute birth charts and Gemini to interpret the structured results. Golden tests check chart calculations independently of the generated reading.
@@ -25,6 +27,10 @@ A Vedic astrology app that uses a Python engine to compute birth charts and Gemi
 `Python` · `FastAPI` · `Next.js` · `Supabase` · `Gemini`
 
 [View source and architecture](https://github.com/gkanumuri1987/fashionatdoor#readme)
+
+[![Latest public commit](https://img.shields.io/github/last-commit/gkanumuri1987/fashionatdoor?style=flat-square&color=21483f)](https://github.com/gkanumuri1987/fashionatdoor/commits)
+
+[Browse all public repositories](https://github.com/gkanumuri1987?tab=repositories)
 
 ---
 
