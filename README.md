@@ -1,30 +1,26 @@
 # ![Comrade Carbon — Full-stack development and applied AI](assets/profile-banner.png)
 
-**I build full-stack products for creators, local businesses, and the people coordinating work behind the scenes.**
+**Gunasekhar Kanumuri · Quality Engineering Lead · Full-stack product development**
 
-My work spans AI-assisted video, voice agents, care coordination, and desktop tools. I’m especially interested in what happens after the model responds: how people review the output, who can act on it, and how the workflow handles mistakes.
+I bring 13+ years in quality engineering to the products I build. My work spans enterprise test automation, data integration, and applied AI. I’m particularly interested in turning acceptance criteria into executable tests and designing AI workflows people can review before they act.
 
-[Public projects](#public-projects) · [Product portfolio](#product-portfolio) · [Technical toolkit](#technical-toolkit)
+[LinkedIn](https://www.linkedin.com/in/gunasekharkanumuri/) · [Public projects](#public-projects) · [Product portfolio](#product-portfolio) · [Technical writing](#technical-writing)
 
 ---
 
 ## Public projects
 
-### Cadre & Leader
+### ![Cadre & Leader — Community coordination](assets/products/cadre.png)
 
-**A community coordination pilot that takes volunteer work from assignment to independent review.**
-
-Members can join a team, RSVP to events, submit completed work, and keep a personal record. Leaders can assign tasks, request clarification, and verify contributions. The local demo uses synthetic data so you can try both sides of the workflow.
+A volunteer coordination pilot. Members can RSVP, complete assigned work, and submit contributions for independent review. The local demo uses synthetic data so you can try both member and leader workflows.
 
 `JavaScript` · `Node.js` · `SQLite`
 
 [View source and try the demo](https://github.com/gkanumuri1987/cadrenleader#readme)
 
-### FashionAtDoor · Jyotish AI
+### ![FashionAtDoor — Jyotish AI](assets/products/fashion.png)
 
-**A Vedic astrology app with a testable calculation engine and AI-assisted readings.**
-
-A Python engine computes the birth chart and passes structured results to Gemini for interpretation. Golden tests check the chart calculations independently of the generated reading.
+A Vedic astrology app that uses a Python engine to compute birth charts and Gemini to interpret the structured results. Golden tests check chart calculations independently of the generated reading.
 
 `Python` · `FastAPI` · `Next.js` · `Supabase` · `Gemini`
 
@@ -34,20 +30,42 @@ A Python engine computes the birth chart and passes structured results to Gemini
 
 ## Product portfolio
 
-- **Taabel Studio** — Take a video from topic research and script development through narration, scene generation, editing, and publishing.
-- **Goona OS** — Answer customer calls, take orders and reservations, and give local businesses a dashboard for customer context and follow-up.
-- **Servelo** — Coordinate care requests for parents across family, provider, and administrator workspaces.
-- **OpenView** — Prepare scripts and reference material in a native macOS speaking assistant with a teleprompter and optional local AI.
-- **TrackYou** — Track workouts, food, health, expenses, and home maintenance from one personal dashboard prototype.
-- **Vizi Innovatives** — Explore AI solutions, software engineering, IT staffing, and training through a business services website.
+### ![Taabel Studio — AI video production](assets/products/taabel.png)
+
+A creator workspace that takes a video from topic research and script development through narration, scene generation, editing, and publishing.
+
+### ![Goona OS — Voice AI for local businesses](assets/products/goona.png)
+
+A phone agent that handles customer questions, orders, and reservations, with a dashboard for customer context and follow-up.
+
+### ![Servelo — Family care coordination](assets/products/servelo.png)
+
+A care coordination workspace where families can request support for parents, providers manage assigned care, and administrators review service requests.
+
+### ![OpenView — macOS speaking assistant](assets/products/openview.png)
+
+A native teleprompter and document-aware speaking assistant for preparing readable scripts and reference material, with optional local AI.
+
+### ![TrackYou — Personal dashboard](assets/products/trackyou.png)
+
+A personal tracking prototype with dedicated views for workouts, food, health, expenses, and home maintenance.
+
+### ![Vizi Innovatives — Technology services](assets/products/vizi.png)
+
+A business services website covering AI solutions, software engineering, IT staffing, and training.
 
 ---
 
+## Technical writing
+
+- **Agentic Playwright automation** — How planning, test generation, and maintenance can each use a dedicated agent. [Read on LinkedIn](https://www.linkedin.com/pulse/playwright-agentic-automating-automation-gunasekhar-kanumuri--6sqdc)
+- **AI-assisted enterprise testing** — A practical architecture for generating, running, and maintaining tests with Playwright and TypeScript. [Read on LinkedIn](https://www.linkedin.com/pulse/i-built-ai-powered-test-automation-platform-writes-runs-kanumuri--qke2c)
+
 ## Technical toolkit
 
-- **Web and APIs** — TypeScript, JavaScript, React, Next.js, Node.js, Python, FastAPI
-- **Data and access** — Supabase, SQLite, server-enforced roles, private-by-default records
-- **Applied AI** — Gemini, Ollama, structured model inputs, voice and media workflows
-- **Verification** — Golden test fixtures, role-based demo walkthroughs, human review of submissions
+- **Quality engineering** — Playwright, ACCELQ, end-to-end automation, regression testing, and golden test fixtures
+- **Web and APIs** — TypeScript, JavaScript, React, Next.js, Node.js, Python, and FastAPI
+- **Data and access** — Supabase, SQLite, and server-enforced roles
+- **Applied AI** — Gemini, Ollama, structured model inputs, and voice and media workflows
 
 [Browse public repositories](https://github.com/gkanumuri1987?tab=repositories)
