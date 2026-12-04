@@ -4,7 +4,7 @@
 
 I bring 13+ years in quality engineering to the products I build. My work spans enterprise test automation, data integration, and applied AI. I’m particularly interested in turning acceptance criteria into executable tests and designing AI workflows people can review before they act.
 
-[Public projects](#public-projects) · [Writing](#technical-writing) · [Product portfolio](#product-portfolio) · [GitHub stats](#github-stats) · [Connect](#connect-with-me)
+[Public projects](#public-projects) · [Writing](#technical-writing) · [Product portfolio](#product-portfolio) · [Skills](#-skills--technologies) · [GitHub activity](#github-stats) · [Connect](#connect-with-me)
 
 ---
 
@@ -65,22 +65,30 @@ A business services website covering AI solutions, software engineering, IT staf
 
 ## 🩰 Skills & Technologies
 
-| Area | Tools and practices |
-| --- | --- |
-| **Quality engineering** | Playwright, ACCELQ, end-to-end automation, regression testing, golden test fixtures |
-| **Web applications** | TypeScript, JavaScript, React, Next.js, Node.js |
-| **APIs and data** | Python, FastAPI, Supabase, SQLite, server-enforced roles |
-| **Applied AI** | Gemini, Ollama, structured model inputs, voice and media workflows |
+**Quality engineering**
+
+![Playwright](https://img.shields.io/static/v1?label=&message=Playwright&color=21483f&style=flat-square) ![ACCELQ](https://img.shields.io/static/v1?label=&message=ACCELQ&color=21483f&style=flat-square)
+
+**Web and APIs**
+
+![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=21483f&style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=21483f&style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/static/v1?label=&message=React&color=21483f&style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/static/v1?label=&message=Next.js&color=21483f&style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/static/v1?label=&message=Node.js&color=21483f&style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/static/v1?label=&message=Python&color=21483f&style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/static/v1?label=&message=FastAPI&color=21483f&style=flat-square&logo=fastapi&logoColor=white)
+
+**Data**
+
+![Supabase](https://img.shields.io/static/v1?label=&message=Supabase&color=21483f&style=flat-square&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/static/v1?label=&message=SQLite&color=21483f&style=flat-square&logo=sqlite&logoColor=white)
+
+**Applied AI**
+
+![Gemini](https://img.shields.io/static/v1?label=&message=Gemini&color=21483f&style=flat-square&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/static/v1?label=&message=Ollama&color=21483f&style=flat-square&logo=ollama&logoColor=white)
 
 ## GitHub stats
 
-| Contributions in the past year | Public repositories | Public pull requests opened |
-| :---: | :---: | :---: |
-| **90** | **4** | **2** |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gkanumuri1987&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gkanumuri1987&amp;theme=github" alt="GitHub activity summary showing contributions over the past year and public repository count" width="700">
+</picture>
 
-_Snapshot from GitHub on December 4, 2026. The public repository count includes this profile repository._
-
-[View GitHub activity](https://github.com/gkanumuri1987?tab=overview#js-contribution-activity-description)
+[View the interactive contribution calendar on GitHub](https://github.com/gkanumuri1987?tab=overview#js-contribution-activity-description)
 
 ## Connect with me
 
