@@ -1,10 +1,10 @@
 # ![Comrade Carbon — Full-stack development and applied AI](assets/profile-banner.png)
 
-**Gunasekhar Kanumuri · Quality Engineering Lead · Full-stack product development**
+**Gunasekhar Kanumuri · Quality engineering leader and full-stack product builder**
 
 I bring 13+ years in quality engineering to the products I build. My work spans enterprise test automation, data integration, and applied AI. I’m particularly interested in turning acceptance criteria into executable tests and designing AI workflows people can review before they act.
 
-[LinkedIn](https://www.linkedin.com/in/gunasekharkanumuri/) · [Public projects](#public-projects) · [Product portfolio](#product-portfolio) · [Technical writing](#technical-writing)
+[Public projects](#public-projects) · [Writing](#technical-writing) · [Product portfolio](#product-portfolio) · [GitHub stats](#github-stats) · [Connect](#connect-with-me)
 
 ---
 
@@ -25,6 +25,13 @@ A Vedic astrology app that uses a Python engine to compute birth charts and Gemi
 `Python` · `FastAPI` · `Next.js` · `Supabase` · `Gemini`
 
 [View source and architecture](https://github.com/gkanumuri1987/fashionatdoor#readme)
+
+---
+
+## Technical writing
+
+- **Agentic Playwright automation** — How planning, test generation, and maintenance can each use a dedicated agent. [Read on LinkedIn](https://www.linkedin.com/pulse/playwright-agentic-automating-automation-gunasekhar-kanumuri--6sqdc)
+- **AI-assisted enterprise testing** — A practical architecture for generating, running, and maintaining tests with Playwright and TypeScript. [Read on LinkedIn](https://www.linkedin.com/pulse/i-built-ai-powered-test-automation-platform-writes-runs-kanumuri--qke2c)
 
 ---
 
@@ -56,16 +63,27 @@ A business services website covering AI solutions, software engineering, IT staf
 
 ---
 
-## Technical writing
+## 🩰 Skills & Technologies
 
-- **Agentic Playwright automation** — How planning, test generation, and maintenance can each use a dedicated agent. [Read on LinkedIn](https://www.linkedin.com/pulse/playwright-agentic-automating-automation-gunasekhar-kanumuri--6sqdc)
-- **AI-assisted enterprise testing** — A practical architecture for generating, running, and maintaining tests with Playwright and TypeScript. [Read on LinkedIn](https://www.linkedin.com/pulse/i-built-ai-powered-test-automation-platform-writes-runs-kanumuri--qke2c)
+| Area | Tools and practices |
+| --- | --- |
+| **Quality engineering** | Playwright, ACCELQ, end-to-end automation, regression testing, golden test fixtures |
+| **Web applications** | TypeScript, JavaScript, React, Next.js, Node.js |
+| **APIs and data** | Python, FastAPI, Supabase, SQLite, server-enforced roles |
+| **Applied AI** | Gemini, Ollama, structured model inputs, voice and media workflows |
 
-## Technical toolkit
+## GitHub stats
 
-- **Quality engineering** — Playwright, ACCELQ, end-to-end automation, regression testing, and golden test fixtures
-- **Web and APIs** — TypeScript, JavaScript, React, Next.js, Node.js, Python, and FastAPI
-- **Data and access** — Supabase, SQLite, and server-enforced roles
-- **Applied AI** — Gemini, Ollama, structured model inputs, and voice and media workflows
+| Contributions in the past year | Public repositories | Public pull requests opened |
+| :---: | :---: | :---: |
+| **90** | **4** | **2** |
 
-[Browse public repositories](https://github.com/gkanumuri1987?tab=repositories)
+_Snapshot from GitHub on December 4, 2026. The public repository count includes this profile repository._
+
+[View GitHub activity](https://github.com/gkanumuri1987?tab=overview#js-contribution-activity-description)
+
+## Connect with me
+
+I’m interested in conversations about quality engineering, test automation, and building products with AI.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/gunasekharkanumuri/) · [Browse my public repositories](https://github.com/gkanumuri1987?tab=repositories)
