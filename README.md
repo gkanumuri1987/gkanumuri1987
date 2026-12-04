@@ -1,4 +1,4 @@
-# Comrade Carbon
+# ![Comrade Carbon — Full-stack development and applied AI](assets/profile-banner.png)
 
 **I build full-stack products for creators, local businesses, and the people coordinating work behind the scenes.**
 
@@ -30,24 +30,24 @@ A Python engine computes the birth chart and passes structured results to Gemini
 
 [View source and architecture](https://github.com/gkanumuri1987/fashionatdoor#readme)
 
+---
+
 ## Product portfolio
 
-| Product | What it helps people do |
-| --- | --- |
-| **Taabel Studio** | Take a video from topic research and script development through narration, scene generation, editing, and publishing. |
-| **Goona OS** | Answer customer calls, take orders and reservations, and give local businesses a dashboard for customer context and follow-up. |
-| **Servelo** | Coordinate care requests for parents across family, provider, and administrator workspaces. |
-| **OpenView** | Prepare scripts and reference material in a native macOS speaking assistant with a teleprompter and optional local AI. |
-| **TrackYou** | Track workouts, food, health, expenses, and home maintenance from one personal dashboard prototype. |
-| **Vizi Innovatives** | Explore AI solutions, software engineering, IT staffing, and training through a business services website. |
+- **Taabel Studio** — Take a video from topic research and script development through narration, scene generation, editing, and publishing.
+- **Goona OS** — Answer customer calls, take orders and reservations, and give local businesses a dashboard for customer context and follow-up.
+- **Servelo** — Coordinate care requests for parents across family, provider, and administrator workspaces.
+- **OpenView** — Prepare scripts and reference material in a native macOS speaking assistant with a teleprompter and optional local AI.
+- **TrackYou** — Track workouts, food, health, expenses, and home maintenance from one personal dashboard prototype.
+- **Vizi Innovatives** — Explore AI solutions, software engineering, IT staffing, and training through a business services website.
+
+---
 
 ## Technical toolkit
 
-| Area | Tools and patterns |
-| --- | --- |
-| **Web and APIs** | TypeScript, JavaScript, React, Next.js, Node.js, Python, FastAPI |
-| **Data and access** | Supabase, SQLite, server-enforced roles, private-by-default records |
-| **Applied AI** | Gemini, Ollama, structured model inputs, voice and media workflows |
-| **Verification** | Golden test fixtures, role-based demo walkthroughs, human review of submissions |
+- **Web and APIs** — TypeScript, JavaScript, React, Next.js, Node.js, Python, FastAPI
+- **Data and access** — Supabase, SQLite, server-enforced roles, private-by-default records
+- **Applied AI** — Gemini, Ollama, structured model inputs, voice and media workflows
+- **Verification** — Golden test fixtures, role-based demo walkthroughs, human review of submissions
 
 [Browse public repositories](https://github.com/gkanumuri1987?tab=repositories)
