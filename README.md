@@ -1,44 +1,53 @@
 # Comrade Carbon
 
-**Full-stack product development · Applied AI · Workflow software**
+**I build full-stack products for creators, local businesses, and the people coordinating work behind the scenes.**
 
-I build web applications that turn multi-step processes into tools people can use. My work spans creator tools, voice AI, care coordination, and community software. Across these products, I focus on clear permissions, predictable workflows, and behavior I can test.
+My work spans AI-assisted video, voice agents, care coordination, and desktop tools. I’m especially interested in what happens after the model responds: how people review the output, who can act on it, and how the workflow handles mistakes.
+
+[Public projects](#public-projects) · [Product portfolio](#product-portfolio) · [Technical toolkit](#technical-toolkit)
+
+---
 
 ## Public projects
 
 ### Cadre & Leader
 
-A community coordination pilot that gives members and appointed leaders a shared workflow for events, assignments, and contributions. Members can RSVP, submit completed work, and keep a personal record. Leaders can review submissions, request clarification, and verify contributions.
+**A community coordination pilot that takes volunteer work from assignment to independent review.**
 
-The implementation includes single-use invitations, server-enforced team permissions, independent contribution review, and private-by-default personal records. The repository includes a local demo with synthetic data so visitors can walk through both roles.
+Members can join a team, RSVP to events, submit completed work, and keep a personal record. Leaders can assign tasks, request clarification, and verify contributions. The local demo uses synthetic data so you can try both sides of the workflow.
 
-**Built with** JavaScript, Node.js, and SQLite.
+`JavaScript` · `Node.js` · `SQLite`
 
-[View the repository and demo walkthrough](https://github.com/gkanumuri1987/cadrenleader#readme)
+[View source and try the demo](https://github.com/gkanumuri1987/cadrenleader#readme)
 
 ### FashionAtDoor · Jyotish AI
 
-An application for Vedic birth charts and AI-assisted readings. A Python engine calculates chart data and produces a structured result. Gemini uses that result to write the interpretation. Golden tests check the calculation layer independently of the generated text.
+**A Vedic astrology app with a testable calculation engine and AI-assisted readings.**
 
-**Built with** Python, FastAPI, Swiss Ephemeris, Next.js, Supabase, and Gemini.
+A Python engine computes the birth chart and passes structured results to Gemini for interpretation. Golden tests check the chart calculations independently of the generated reading.
 
-[View the architecture and source](https://github.com/gkanumuri1987/fashionatdoor#readme)
+`Python` · `FastAPI` · `Next.js` · `Supabase` · `Gemini`
 
-## Private product portfolio
+[View source and architecture](https://github.com/gkanumuri1987/fashionatdoor#readme)
 
-| Product | What it does |
+## Product portfolio
+
+| Product | What it helps people do |
 | --- | --- |
-| **Taabel Studio** (MediaFlow) | AI-assisted creator workspace for researching ideas, developing scripts, and turning them into narrated videos. It brings scene generation, editing, and publishing workflows into one studio. |
-| **Goona OS** (VoxoraAI) | Voice AI and operations software for local businesses. The phone agent handles customer questions, orders, and reservations, while a dashboard brings customer context and follow-up actions together. |
-| **Servelo** (OpusParenting) | Care coordination software for families supporting their parents. Families submit service requests, providers work with assigned families, and administrators review applications and manage work orders. |
-| **OpenView** | Native macOS teleprompter and document-aware speaking assistant. It helps users prepare scripts and reference material, with support for local AI through Ollama. |
-| **TrackYou** | Personal tracking prototype with a dashboard and dedicated views for workouts, food, health, expenses, and home maintenance. |
-| **Vizi Innovatives** | Business website presenting AI solutions, software engineering, IT staffing, and training services. |
+| **Taabel Studio** | Take a video from topic research and script development through narration, scene generation, editing, and publishing. |
+| **Goona OS** | Answer customer calls, take orders and reservations, and give local businesses a dashboard for customer context and follow-up. |
+| **Servelo** | Coordinate care requests for parents across family, provider, and administrator workspaces. |
+| **OpenView** | Prepare scripts and reference material in a native macOS speaking assistant with a teleprompter and optional local AI. |
+| **TrackYou** | Track workouts, food, health, expenses, and home maintenance from one personal dashboard prototype. |
+| **Vizi Innovatives** | Explore AI solutions, software engineering, IT staffing, and training through a business services website. |
 
-## What I focus on
+## Technical toolkit
 
-- **Applied AI** — Give models structured inputs and keep computations in testable code.
-- **Workflow design** — Make it clear who can act, what happens next, and how work gets reviewed.
-- **Full-stack development** — Connect interfaces, APIs, persistence, and tests around a complete user flow.
+| Area | Tools and patterns |
+| --- | --- |
+| **Web and APIs** | TypeScript, JavaScript, React, Next.js, Node.js, Python, FastAPI |
+| **Data and access** | Supabase, SQLite, server-enforced roles, private-by-default records |
+| **Applied AI** | Gemini, Ollama, structured model inputs, voice and media workflows |
+| **Verification** | Golden test fixtures, role-based demo walkthroughs, human review of submissions |
 
-[GitHub profile](https://github.com/gkanumuri1987) · [Public repositories](https://github.com/gkanumuri1987?tab=repositories)
+[Browse public repositories](https://github.com/gkanumuri1987?tab=repositories)
