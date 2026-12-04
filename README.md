@@ -67,19 +67,34 @@ A business services website covering AI solutions, software engineering, IT staf
 
 **Quality engineering**
 
-![Playwright](https://img.shields.io/static/v1?label=&message=Playwright&color=21483f&style=flat-square) ![ACCELQ](https://img.shields.io/static/v1?label=&message=ACCELQ&color=21483f&style=flat-square)
+![Playwright](https://img.shields.io/static/v1?label=&message=Playwright&color=21483f&style=flat-square) ![ACCELQ](https://img.shields.io/static/v1?label=&message=ACCELQ&color=21483f&style=flat-square) ![LambdaTest](https://img.shields.io/static/v1?label=&message=LambdaTest&color=21483f&style=flat-square) ![pytest](https://img.shields.io/static/v1?label=&message=pytest&color=21483f&style=flat-square&logo=pytest&logoColor=white)
 
-**Web and APIs**
+End-to-end and regression automation, smoke testing, exploratory testing, and production verification.
 
-![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=21483f&style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=21483f&style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/static/v1?label=&message=React&color=21483f&style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/static/v1?label=&message=Next.js&color=21483f&style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/static/v1?label=&message=Node.js&color=21483f&style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/static/v1?label=&message=Python&color=21483f&style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/static/v1?label=&message=FastAPI&color=21483f&style=flat-square&logo=fastapi&logoColor=white)
+**CI/CD and delivery**
 
-**Data**
+![Azure DevOps](https://img.shields.io/static/v1?label=&message=Azure+DevOps&color=21483f&style=flat-square) ![GitHub Actions](https://img.shields.io/static/v1?label=&message=GitHub+Actions&color=21483f&style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/static/v1?label=&message=Docker&color=21483f&style=flat-square&logo=docker&logoColor=white)
+
+Acceptance criteria in Azure DevOps, CI quality gates, and containerized development.
+
+**AI-assisted engineering**
+
+![Claude Code](https://img.shields.io/static/v1?label=&message=Claude+Code&color=21483f&style=flat-square) ![Playwright MCP](https://img.shields.io/static/v1?label=&message=Playwright+MCP&color=21483f&style=flat-square) ![Gemini](https://img.shields.io/static/v1?label=&message=Gemini&color=21483f&style=flat-square&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/static/v1?label=&message=Ollama&color=21483f&style=flat-square&logo=ollama&logoColor=white)
+
+Agent-assisted test planning, generation, and locator maintenance.
+
+**Application development**
+
+![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=21483f&style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=21483f&style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/static/v1?label=&message=Python&color=21483f&style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/static/v1?label=&message=React&color=21483f&style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/static/v1?label=&message=Next.js&color=21483f&style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/static/v1?label=&message=Node.js&color=21483f&style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/static/v1?label=&message=FastAPI&color=21483f&style=flat-square&logo=fastapi&logoColor=white)
+
+**Data and integration**
 
 ![Supabase](https://img.shields.io/static/v1?label=&message=Supabase&color=21483f&style=flat-square&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/static/v1?label=&message=SQLite&color=21483f&style=flat-square&logo=sqlite&logoColor=white)
 
-**Applied AI**
+**Credentials and continuing education**  
+ACCELQ Automation Expert · LambdaTest Software Testing Professional Certificate · Claude Code in Action
 
-![Gemini](https://img.shields.io/static/v1?label=&message=Gemini&color=21483f&style=flat-square&logo=googlegemini&logoColor=white) ![Ollama](https://img.shields.io/static/v1?label=&message=Ollama&color=21483f&style=flat-square&logo=ollama&logoColor=white)
+Coursework includes Apache PySpark, AIOps, AWS Cloud Practitioner prep, and Azure Fundamentals prep. [View credentials on LinkedIn](https://www.linkedin.com/in/gunasekharkanumuri/)
 
 ## GitHub stats
 
